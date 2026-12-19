@@ -6,6 +6,7 @@ TruWorlds Desktop is a small [Electron](https://www.electronjs.org/) app that op
 
 ## Screenshots
 
+| Where | Link |
 |---|---|
 | Website | https://www.eclipseinteractives.com/downloads/releases/truworlds-desktop-v1.0.0-win-64-zip.com/screenshots.html |
 | Google Drive folder | https://drive.google.com/drive/folders/14Ef_uQJqrH3I4LMZzFkQymUTCKhzTaSU?usp=sharing |
