@@ -4,6 +4,10 @@
 
 TruWorlds Desktop is a small [Electron](https://www.electronjs.org/) app that opens the real TruWorlds website (https://truworlds.com/home) in its own fullscreen window, for people who prefer a desktop app to a browser tab. Games still run in the official TruWorlds launcher.
 
+## Screenshots
+| Website | https://www.eclipseinteractives.com/downloads/releases/truworlds-desktop-v1.0.0-win-64-zip.com/screenshots.html |
+| Google Drive folder | https://drive.google.com/drive/folders/14Ef_uQJqrH3I4LMZzFkQymUTCKhzTaSU?usp=sharing |
+
 ## Download
 
 **Windows 10 or 11 (64-bit). Version 1.0.0.**
