@@ -104,7 +104,7 @@ Mac and Linux versions are not available.
 You don't need to do this to use the app. It's here so you can check that the download matches the source.
 
 1. Install [Node.js](https://nodejs.org) (LTS).
-2. Get the code with **Code → Download ZIP** on this page and extract it, or run `git clone https://github.com/MurphySheppard/truworlds-desktop.git`.
+2. Get the code with **Code → Download ZIP** on this page and extract it, or run `git clone https://github.com/StylesOnT/truworlds-desktop.git`.
 3. In a terminal in the project folder:
 
 ```bash
